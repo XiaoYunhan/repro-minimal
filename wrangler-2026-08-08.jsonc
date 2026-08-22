@@ -1,0 +1,5 @@
+{
+  "name": "compat-date-repro",
+  "main": "./src/index.ts",
+  "compatibility_date": "2026-08-08"
+}
